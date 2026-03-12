@@ -1,0 +1,1003 @@
+2026-03-12 17:23:23,564 | INFO | Config OK: API_ID=31909151, OWNER_ID=1145764908, GROUP_ID=-1001804980966
+2026-03-12 17:23:23,567 | INFO | Bot is starting… Press Ctrl+C to stop.
+2026-03-12 17:23:24,531 | INFO | Start creating a new auth key on DC2
+2026-03-12 17:23:24,532 | INFO | Connecting...
+2026-03-12 17:23:24,846 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:23:26,944 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:23:26,946 | INFO | Disconnected
+2026-03-12 17:23:26,959 | INFO | Connecting...
+2026-03-12 17:23:27,164 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:23:27,165 | INFO | NetworkTask started
+2026-03-12 17:23:28,089 | INFO | Session initialized: Layer 158
+2026-03-12 17:23:28,089 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:23:28,090 | INFO | System: Windows 11 (en)
+2026-03-12 17:23:28,090 | INFO | Session started
+2026-03-12 17:23:28,091 | INFO | PingTask started
+2026-03-12 17:23:28,354 | INFO | PingTask stopped
+2026-03-12 17:23:28,355 | INFO | NetworkTask stopped
+2026-03-12 17:23:28,356 | INFO | Disconnected
+2026-03-12 17:23:28,356 | INFO | Session stopped
+2026-03-12 17:23:28,431 | INFO | Start creating a new auth key on DC5
+2026-03-12 17:23:28,432 | INFO | Connecting...
+2026-03-12 17:23:28,559 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:23:30,040 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:23:30,042 | INFO | Disconnected
+2026-03-12 17:23:30,097 | INFO | Connecting...
+2026-03-12 17:23:30,234 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:23:30,235 | INFO | NetworkTask started
+2026-03-12 17:23:30,888 | INFO | Session initialized: Layer 158
+2026-03-12 17:23:30,888 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:23:30,889 | INFO | System: Windows 11 (en)
+2026-03-12 17:23:30,889 | INFO | Session started
+2026-03-12 17:23:30,890 | INFO | PingTask started
+2026-03-12 17:23:31,376 | INFO | Started 16 HandlerTasks
+2026-03-12 17:23:51,491 | INFO | /start from user_id=1145764908
+2026-03-12 17:23:51,492 | ERROR | Invalid parse mode "markdown"
+Traceback (most recent call last):
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\dispatcher.py", line 240, in handler_worker
+    await handler.callback(self.client, *args)
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 57, in start_command
+    await message.reply_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\types\messages_and_media\message.py", line 970, in reply_text
+    return await self._client.send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\send_message.py", line 124, in send_message
+    message, entities = (await utils.parse_text_entities(self, text, parse_mode, entities)).values()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\utils.py", line 354, in parse_text_entities
+    text, entities = (await client.parser.parse(text, parse_mode)).values()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\parser\parser.py", line 54, in parse
+    raise ValueError(f'Invalid parse mode "{mode}"')
+ValueError: Invalid parse mode "markdown"
+2026-03-12 17:24:54,229 | INFO | Stop signal received (SIGINT). Exiting...
+2026-03-12 17:24:54,330 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:24:54,332 | INFO | PingTask stopped
+2026-03-12 17:24:54,333 | INFO | NetworkTask stopped
+2026-03-12 17:24:54,333 | INFO | Disconnected
+2026-03-12 17:24:54,334 | INFO | Session stopped
+2026-03-12 17:25:30,825 | INFO | Config OK: API_ID=31909151, OWNER_ID=1145764908, GROUP_ID=-1001804980966
+2026-03-12 17:25:30,827 | INFO | Bot is starting… Press Ctrl+C to stop.
+2026-03-12 17:25:31,628 | INFO | Connecting...
+2026-03-12 17:25:31,745 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:25:31,785 | INFO | NetworkTask started
+2026-03-12 17:25:32,156 | INFO | Session initialized: Layer 158
+2026-03-12 17:25:32,156 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:25:32,157 | INFO | System: Windows 11 (en)
+2026-03-12 17:25:32,157 | INFO | Session started
+2026-03-12 17:25:32,160 | INFO | PingTask started
+2026-03-12 17:25:32,349 | INFO | Started 16 HandlerTasks
+2026-03-12 17:26:12,711 | INFO | /start from user_id=1145764908
+2026-03-12 17:26:24,919 | INFO | Message from user_id=1145764908: 'varisu certificate'
+2026-03-12 17:26:25,065 | ERROR | Search error: Telegram says: [400 PEER_ID_INVALID] - The peer id being used is invalid or not known yet. Make sure you meet the peer before interacting with it 
+Traceback (most recent call last):
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 62, in resolve_peer
+    return await self.storage.get_peer_by_id(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\storage\sqlite_storage.py", line 142, in get_peer_by_id
+    raise KeyError(f"ID not found: {peer_id}")
+KeyError: 'ID not found: -1001804980966'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 85, in resolve_peer
+    return await self.storage.get_peer_by_phone_number(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\storage\sqlite_storage.py", line 168, in get_peer_by_phone_number
+    raise KeyError(f"Phone number not found: {phone_number}")
+KeyError: 'Phone number not found: -1001804980966'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 94, in search_files
+    async for msg in client.search_messages(Config.GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 37, in get_chunk
+    peer=await client.resolve_peer(chat_id),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 87, in resolve_peer
+    raise PeerIdInvalid
+pyrogram.errors.exceptions.bad_request_400.PeerIdInvalid: Telegram says: [400 PEER_ID_INVALID] - The peer id being used is invalid or not known yet. Make sure you meet the peer before interacting with it 
+2026-03-12 17:26:49,368 | INFO | Message from user_id=1145764908: 'Sivakarthikeyan.mp4'
+2026-03-12 17:26:49,572 | ERROR | Search error: Telegram says: [400 PEER_ID_INVALID] - The peer id being used is invalid or not known yet. Make sure you meet the peer before interacting with it 
+Traceback (most recent call last):
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 62, in resolve_peer
+    return await self.storage.get_peer_by_id(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\storage\sqlite_storage.py", line 142, in get_peer_by_id
+    raise KeyError(f"ID not found: {peer_id}")
+KeyError: 'ID not found: -1001804980966'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 85, in resolve_peer
+    return await self.storage.get_peer_by_phone_number(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\storage\sqlite_storage.py", line 168, in get_peer_by_phone_number
+    raise KeyError(f"Phone number not found: {phone_number}")
+KeyError: 'Phone number not found: -1001804980966'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 94, in search_files
+    async for msg in client.search_messages(Config.GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 37, in get_chunk
+    peer=await client.resolve_peer(chat_id),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 87, in resolve_peer
+    raise PeerIdInvalid
+pyrogram.errors.exceptions.bad_request_400.PeerIdInvalid: Telegram says: [400 PEER_ID_INVALID] - The peer id being used is invalid or not known yet. Make sure you meet the peer before interacting with it 
+2026-03-12 17:28:07,845 | INFO | Stop signal received (SIGINT). Exiting...
+2026-03-12 17:28:07,893 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:28:07,894 | INFO | PingTask stopped
+2026-03-12 17:28:07,896 | INFO | NetworkTask stopped
+2026-03-12 17:28:07,896 | INFO | Disconnected
+2026-03-12 17:28:07,896 | INFO | Session stopped
+2026-03-12 17:28:15,307 | INFO | Config OK: API_ID=31909151, OWNER_ID=1145764908, GROUP_ID=-1001804980966
+2026-03-12 17:28:15,308 | INFO | Bot is starting…
+2026-03-12 17:28:16,104 | INFO | Connecting...
+2026-03-12 17:28:16,202 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:28:16,204 | INFO | NetworkTask started
+2026-03-12 17:28:16,769 | INFO | Session initialized: Layer 158
+2026-03-12 17:28:16,769 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:28:16,770 | INFO | System: Windows 11 (en)
+2026-03-12 17:28:16,770 | INFO | Session started
+2026-03-12 17:28:16,773 | INFO | PingTask started
+2026-03-12 17:28:17,030 | INFO | Started 16 HandlerTasks
+2026-03-12 17:28:17,271 | INFO | ✅ Group resolved: 'Jarvis' (id=-1001804980966)
+2026-03-12 17:28:17,271 | INFO | Bot is ready and waiting for messages…
+2026-03-12 17:28:33,392 | INFO | Message from user_id=1145764908: 'Sivakarthikeyan.mp4'
+2026-03-12 17:28:33,608 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 92, in search_files
+    async for msg in client.search_messages(int(Config.GROUP_ID), query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:30:08,145 | INFO | Stop signal received (SIGINT). Exiting...
+2026-03-12 17:30:08,155 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:30:08,156 | INFO | PingTask stopped
+2026-03-12 17:30:08,161 | INFO | NetworkTask stopped
+2026-03-12 17:30:08,162 | INFO | Disconnected
+2026-03-12 17:30:08,162 | INFO | Session stopped
+2026-03-12 17:30:15,839 | INFO | Config OK | OWNER=1145764908 | GROUP=-1001804980966
+2026-03-12 17:30:15,841 | INFO | Starting USER client (you may be asked for phone + OTP once)…
+2026-03-12 17:30:16,791 | INFO | Start creating a new auth key on DC2
+2026-03-12 17:30:16,792 | INFO | Connecting...
+2026-03-12 17:30:17,034 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:30:19,002 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:30:19,003 | INFO | Disconnected
+2026-03-12 17:30:19,019 | INFO | Connecting...
+2026-03-12 17:30:19,329 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:30:19,331 | INFO | NetworkTask started
+2026-03-12 17:30:20,516 | INFO | Session initialized: Layer 158
+2026-03-12 17:30:20,516 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:30:20,516 | INFO | System: Windows 11 (en)
+2026-03-12 17:30:20,517 | INFO | Session started
+2026-03-12 17:30:20,558 | INFO | PingTask started
+2026-03-12 17:30:47,767 | INFO | PingTask stopped
+2026-03-12 17:30:47,768 | INFO | NetworkTask stopped
+2026-03-12 17:30:47,768 | INFO | Disconnected
+2026-03-12 17:30:47,769 | INFO | Session stopped
+2026-03-12 17:30:47,787 | INFO | Start creating a new auth key on DC5
+2026-03-12 17:30:47,790 | INFO | Connecting...
+2026-03-12 17:30:47,959 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:30:49,424 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:30:49,425 | INFO | Disconnected
+2026-03-12 17:30:49,482 | INFO | Connecting...
+2026-03-12 17:30:49,598 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:30:49,598 | INFO | NetworkTask started
+2026-03-12 17:30:50,111 | INFO | Session initialized: Layer 158
+2026-03-12 17:30:50,112 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:30:50,112 | INFO | System: Windows 11 (en)
+2026-03-12 17:30:50,112 | INFO | Session started
+2026-03-12 17:30:50,113 | INFO | PingTask started
+2026-03-12 17:30:50,519 | INFO | Started 16 HandlerTasks
+2026-03-12 17:30:50,519 | INFO | User client ready.
+2026-03-12 17:30:50,770 | INFO | ✅ Group resolved: 'Jarvis' (id=-1001804980966)
+2026-03-12 17:30:50,771 | INFO | Starting BOT client…
+2026-03-12 17:30:50,939 | INFO | Start creating a new auth key on DC2
+2026-03-12 17:30:50,941 | INFO | Connecting...
+2026-03-12 17:30:51,156 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:30:53,514 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:30:53,515 | INFO | Disconnected
+2026-03-12 17:30:53,562 | INFO | Connecting...
+2026-03-12 17:30:53,796 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:30:53,797 | INFO | NetworkTask started
+2026-03-12 17:30:54,929 | INFO | Session initialized: Layer 158
+2026-03-12 17:30:54,929 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:30:54,929 | INFO | System: Windows 11 (en)
+2026-03-12 17:30:54,930 | INFO | Session started
+2026-03-12 17:30:54,932 | INFO | PingTask started
+2026-03-12 17:30:55,132 | INFO | PingTask stopped
+2026-03-12 17:30:55,133 | INFO | NetworkTask stopped
+2026-03-12 17:30:55,134 | INFO | Disconnected
+2026-03-12 17:30:55,134 | INFO | Session stopped
+2026-03-12 17:30:55,148 | INFO | Start creating a new auth key on DC5
+2026-03-12 17:30:55,149 | INFO | Connecting...
+2026-03-12 17:30:55,237 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:30:56,906 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:30:56,907 | INFO | Disconnected
+2026-03-12 17:30:56,963 | INFO | Connecting...
+2026-03-12 17:30:57,074 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:30:57,075 | INFO | NetworkTask started
+2026-03-12 17:30:57,593 | INFO | Session initialized: Layer 158
+2026-03-12 17:30:57,593 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:30:57,594 | INFO | System: Windows 11 (en)
+2026-03-12 17:30:57,594 | INFO | Session started
+2026-03-12 17:30:57,594 | INFO | PingTask started
+2026-03-12 17:30:57,998 | INFO | Started 16 HandlerTasks
+2026-03-12 17:30:58,000 | INFO | ✅ Bot is ready! Waiting for messages…
+2026-03-12 17:31:15,155 | INFO | Query from 1145764908: 'Sivakarthikeyan.mp4'
+2026-03-12 17:31:15,372 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+    async for msg in user_app.search_messages(GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:33:26,405 | INFO | NetworkTask stopped
+2026-03-12 17:33:26,420 | INFO | NetworkTask stopped
+2026-03-12 17:33:26,427 | INFO | PingTask stopped
+2026-03-12 17:33:26,438 | INFO | PingTask stopped
+2026-03-12 17:33:26,446 | INFO | Close exception: ConnectionAbortedError [WinError 1236] The network connection was aborted by the local system
+2026-03-12 17:33:26,450 | INFO | Disconnected
+2026-03-12 17:33:26,455 | INFO | Session stopped
+2026-03-12 17:33:26,460 | INFO | Connecting...
+2026-03-12 17:33:26,464 | INFO | Close exception: ConnectionAbortedError [WinError 1236] The network connection was aborted by the local system
+2026-03-12 17:33:26,465 | INFO | Disconnected
+2026-03-12 17:33:26,466 | INFO | Session stopped
+2026-03-12 17:33:26,467 | INFO | Connecting...
+2026-03-12 17:33:26,468 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 17:33:26,468 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 17:33:27,480 | INFO | Connecting...
+2026-03-12 17:33:27,481 | INFO | Connecting...
+2026-03-12 17:33:27,649 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:33:27,650 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:33:27,650 | INFO | NetworkTask started
+2026-03-12 17:33:27,651 | INFO | NetworkTask started
+2026-03-12 17:33:28,192 | INFO | Session initialized: Layer 158
+2026-03-12 17:33:28,192 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:33:28,193 | INFO | System: Windows 11 (en)
+2026-03-12 17:33:28,193 | INFO | Session started
+2026-03-12 17:33:28,193 | INFO | PingTask started
+2026-03-12 17:33:28,241 | INFO | Session initialized: Layer 158
+2026-03-12 17:33:28,242 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:33:28,242 | INFO | System: Windows 11 (en)
+2026-03-12 17:33:28,242 | INFO | Session started
+2026-03-12 17:33:28,242 | INFO | PingTask started
+2026-03-12 17:33:39,542 | INFO | Query from 1145764908: 'hi'
+2026-03-12 17:33:39,853 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+    async for msg in user_app.search_messages(GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:33:56,248 | INFO | Query from 1145764908: 'Sivakarthikeyan.mp4'
+2026-03-12 17:33:56,452 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+    async for msg in user_app.search_messages(GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:34:10,426 | INFO | Stop signal received (SIGINT). Exiting...
+2026-03-12 17:34:10,482 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:34:10,483 | INFO | PingTask stopped
+2026-03-12 17:34:10,483 | INFO | NetworkTask stopped
+2026-03-12 17:34:10,484 | INFO | Disconnected
+2026-03-12 17:34:10,484 | INFO | Session stopped
+2026-03-12 17:34:10,491 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:34:10,492 | INFO | PingTask stopped
+2026-03-12 17:34:10,492 | INFO | NetworkTask stopped
+2026-03-12 17:34:10,492 | INFO | Disconnected
+2026-03-12 17:34:10,493 | INFO | Session stopped
+2026-03-12 17:34:15,626 | INFO | Config OK | OWNER=1145764908 | GROUP=-1001804980966
+2026-03-12 17:34:15,628 | INFO | Starting USER client (you may be asked for phone + OTP once)…
+2026-03-12 17:34:16,547 | INFO | Connecting...
+2026-03-12 17:34:16,606 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:34:16,607 | INFO | NetworkTask started
+2026-03-12 17:34:16,908 | INFO | Session initialized: Layer 158
+2026-03-12 17:34:16,908 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:34:16,908 | INFO | System: Windows 11 (en)
+2026-03-12 17:34:16,909 | INFO | Session started
+2026-03-12 17:34:16,911 | INFO | PingTask started
+2026-03-12 17:34:17,150 | INFO | Started 16 HandlerTasks
+2026-03-12 17:34:17,151 | INFO | User client ready.
+2026-03-12 17:34:17,245 | INFO | ✅ Group resolved: 'Jarvis' (id=-1001804980966)
+2026-03-12 17:34:17,246 | INFO | Starting BOT client…
+2026-03-12 17:34:17,315 | INFO | Connecting...
+2026-03-12 17:34:17,378 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:34:17,379 | INFO | NetworkTask started
+2026-03-12 17:34:17,719 | INFO | Session initialized: Layer 158
+2026-03-12 17:34:17,720 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:34:17,720 | INFO | System: Windows 11 (en)
+2026-03-12 17:34:17,720 | INFO | Session started
+2026-03-12 17:34:17,723 | INFO | PingTask started
+2026-03-12 17:34:17,931 | INFO | Started 16 HandlerTasks
+2026-03-12 17:34:17,932 | INFO | ✅ Bot is ready! Waiting for messages…
+2026-03-12 17:34:30,984 | INFO | NetworkTask stopped
+2026-03-12 17:34:31,029 | INFO | NetworkTask stopped
+2026-03-12 17:34:31,046 | INFO | PingTask stopped
+2026-03-12 17:34:31,060 | INFO | PingTask stopped
+2026-03-12 17:34:31,066 | INFO | Close exception: ConnectionAbortedError [WinError 1236] The network connection was aborted by the local system
+2026-03-12 17:34:31,070 | INFO | Disconnected
+2026-03-12 17:34:31,071 | INFO | Session stopped
+2026-03-12 17:34:31,072 | INFO | Connecting...
+2026-03-12 17:34:31,073 | INFO | Close exception: ConnectionAbortedError [WinError 1236] The network connection was aborted by the local system
+2026-03-12 17:34:31,073 | INFO | Disconnected
+2026-03-12 17:34:31,073 | INFO | Session stopped
+2026-03-12 17:34:31,073 | INFO | Connecting...
+2026-03-12 17:34:31,074 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 17:34:31,074 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 17:34:32,082 | INFO | Connecting...
+2026-03-12 17:34:32,083 | INFO | Connecting...
+2026-03-12 17:34:32,225 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:34:32,225 | INFO | NetworkTask started
+2026-03-12 17:34:32,301 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:34:32,301 | INFO | NetworkTask started
+2026-03-12 17:34:33,038 | INFO | Session initialized: Layer 158
+2026-03-12 17:34:33,039 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:34:33,039 | INFO | System: Windows 11 (en)
+2026-03-12 17:34:33,040 | INFO | Session started
+2026-03-12 17:34:33,040 | INFO | PingTask started
+2026-03-12 17:34:33,040 | INFO | Session initialized: Layer 158
+2026-03-12 17:34:33,040 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:34:33,040 | INFO | System: Windows 11 (en)
+2026-03-12 17:34:33,041 | INFO | Session started
+2026-03-12 17:34:33,041 | INFO | PingTask started
+2026-03-12 17:34:39,185 | INFO | Query from 1145764908: 'Sivakarthikeyan.mp4'
+2026-03-12 17:34:39,454 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+    async for msg in user_app.search_messages(GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:35:41,241 | INFO | Stop signal received (SIGINT). Exiting...
+2026-03-12 17:35:41,293 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:35:41,293 | INFO | PingTask stopped
+2026-03-12 17:35:41,296 | INFO | NetworkTask stopped
+2026-03-12 17:35:41,296 | INFO | Disconnected
+2026-03-12 17:35:41,296 | INFO | Session stopped
+2026-03-12 17:35:41,304 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:35:41,305 | INFO | PingTask stopped
+2026-03-12 17:35:41,306 | INFO | NetworkTask stopped
+2026-03-12 17:35:41,306 | INFO | Disconnected
+2026-03-12 17:35:41,307 | INFO | Session stopped
+2026-03-12 17:35:45,550 | INFO | Config OK | OWNER=1145764908 | GROUP=-1001804980966
+2026-03-12 17:35:45,552 | INFO | Starting USER client (you may be asked for phone + OTP once)…
+2026-03-12 17:35:46,363 | INFO | Connecting...
+2026-03-12 17:35:46,492 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:35:46,493 | INFO | NetworkTask started
+2026-03-12 17:35:47,116 | INFO | Session initialized: Layer 158
+2026-03-12 17:35:47,117 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:35:47,117 | INFO | System: Windows 11 (en)
+2026-03-12 17:35:47,117 | INFO | Session started
+2026-03-12 17:35:47,120 | INFO | PingTask started
+2026-03-12 17:35:47,445 | INFO | Started 16 HandlerTasks
+2026-03-12 17:35:47,445 | INFO | User client ready.
+2026-03-12 17:35:47,594 | INFO | ✅ Group resolved: 'Jarvis' (id=-1001804980966)
+2026-03-12 17:35:47,594 | INFO | Starting BOT client…
+2026-03-12 17:35:47,622 | INFO | Connecting...
+2026-03-12 17:35:47,741 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:35:47,742 | INFO | NetworkTask started
+2026-03-12 17:35:48,386 | INFO | Session initialized: Layer 158
+2026-03-12 17:35:48,386 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:35:48,387 | INFO | System: Windows 11 (en)
+2026-03-12 17:35:48,387 | INFO | Session started
+2026-03-12 17:35:48,389 | INFO | PingTask started
+2026-03-12 17:35:48,676 | INFO | Started 16 HandlerTasks
+2026-03-12 17:35:48,677 | INFO | ✅ Bot is ready! Waiting for messages…
+2026-03-12 17:36:05,617 | INFO | Query from 1145764908: '34f'
+2026-03-12 17:36:05,962 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+    async for msg in user_app.search_messages(GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:36:27,880 | INFO | Query from 1145764908: '[12-03-2026 17:31] Kishore L: Sivakarthikeyan.mp4\n[12-03-2026 17:34] Kishore L: Sivakarthikeyan.mp4'
+2026-03-12 17:36:28,237 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+    async for msg in user_app.search_messages(GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:36:48,209 | INFO | Query from 1145764908: 'Sivakarthikeyan.mp4'
+2026-03-12 17:36:48,478 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+    async for msg in user_app.search_messages(GROUP_ID, query=query):
+    ...<3 lines>...
+            break
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:39:17,508 | INFO | /start from 1145764908
+2026-03-12 17:40:07,889 | INFO | Query from 1145764908: 'tailscale-setup-1.94.2.exe'
+2026-03-12 17:40:08,340 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+        name = m.file_name or f"video_{message.id}.mp4"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        name = m.file_name or m.title or f"audio_{message.id}.mp3"
+        ^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:40:40,393 | INFO | Query from 1145764908: 'tailscale-setup-1.94.2.exe'
+2026-03-12 17:40:40,767 | ERROR | Search error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 103, in search_files
+        name = m.file_name or f"video_{message.id}.mp4"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        name = m.file_name or m.title or f"audio_{message.id}.mp3"
+        ^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 130, in search_messages
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\search_messages.py", line 35, in get_chunk
+    r = await client.invoke(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.Search")
+2026-03-12 17:43:28,849 | INFO | Stop signal received (SIGINT). Exiting...
+2026-03-12 17:43:28,899 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:43:28,899 | INFO | PingTask stopped
+2026-03-12 17:43:28,900 | INFO | NetworkTask stopped
+2026-03-12 17:43:28,900 | INFO | Disconnected
+2026-03-12 17:43:28,901 | INFO | Session stopped
+2026-03-12 17:43:28,910 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:43:28,911 | INFO | PingTask stopped
+2026-03-12 17:43:28,911 | INFO | NetworkTask stopped
+2026-03-12 17:43:28,912 | INFO | Disconnected
+2026-03-12 17:43:28,912 | INFO | Session stopped
+2026-03-12 17:43:52,839 | INFO | Database ready: files.db
+2026-03-12 17:43:53,693 | INFO | Connecting...
+2026-03-12 17:43:53,761 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:43:53,763 | INFO | NetworkTask started
+2026-03-12 17:43:54,323 | INFO | Session initialized: Layer 158
+2026-03-12 17:43:54,324 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:43:54,324 | INFO | System: Windows 11 (en)
+2026-03-12 17:43:54,324 | INFO | Session started
+2026-03-12 17:43:54,326 | INFO | PingTask started
+2026-03-12 17:43:54,637 | INFO | Started 16 HandlerTasks
+2026-03-12 17:43:54,815 | INFO | ✅ Bot logged in as @kishoregdriveindexbot
+2026-03-12 17:43:54,964 | INFO | ✅ Group resolved: 'Jarvis'
+2026-03-12 17:43:54,965 | INFO | ✅ Bot is ready! Waiting for messages…
+2026-03-12 17:44:07,453 | ERROR | Index error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.GetHistory")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 203, in index_command
+    async for msg in client.get_chat_history(GROUP_ID):
+    ...<9 lines>...
+                )
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\get_chat_history.py", line 101, in get_chat_history
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\get_chat_history.py", line 35, in get_chunk
+    messages = await client.invoke(
+               ^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.GetHistory")
+2026-03-12 17:45:03,657 | INFO | Stop signal received (SIGINT). Exiting...
+2026-03-12 17:45:03,706 | INFO | Stopped 16 HandlerTasks
+2026-03-12 17:45:03,707 | INFO | PingTask stopped
+2026-03-12 17:45:03,707 | INFO | NetworkTask stopped
+2026-03-12 17:45:03,708 | INFO | Disconnected
+2026-03-12 17:45:03,708 | INFO | Session stopped
+2026-03-12 17:46:01,423 | INFO | Database ready: files.db
+2026-03-12 17:46:02,209 | INFO | Start creating a new auth key on DC2
+2026-03-12 17:46:02,210 | INFO | Connecting...
+2026-03-12 17:46:02,386 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:46:04,595 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:46:04,597 | INFO | Disconnected
+2026-03-12 17:46:04,653 | INFO | Connecting...
+2026-03-12 17:46:04,870 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:46:04,871 | INFO | NetworkTask started
+2026-03-12 17:46:05,858 | INFO | Session initialized: Layer 158
+2026-03-12 17:46:05,858 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:46:05,859 | INFO | System: Windows 11 (en)
+2026-03-12 17:46:05,859 | INFO | Session started
+2026-03-12 17:46:05,862 | INFO | PingTask started
+2026-03-12 17:46:06,107 | INFO | PingTask stopped
+2026-03-12 17:46:06,108 | INFO | NetworkTask stopped
+2026-03-12 17:46:06,108 | INFO | Disconnected
+2026-03-12 17:46:06,108 | INFO | Session stopped
+2026-03-12 17:46:06,161 | INFO | Start creating a new auth key on DC5
+2026-03-12 17:46:06,162 | INFO | Connecting...
+2026-03-12 17:46:06,265 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:46:07,960 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:46:07,961 | INFO | Disconnected
+2026-03-12 17:46:08,023 | INFO | Connecting...
+2026-03-12 17:46:08,112 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:46:08,113 | INFO | NetworkTask started
+2026-03-12 17:46:08,626 | INFO | Session initialized: Layer 158
+2026-03-12 17:46:08,626 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:46:08,627 | INFO | System: Windows 11 (en)
+2026-03-12 17:46:08,627 | INFO | Session started
+2026-03-12 17:46:08,627 | INFO | PingTask started
+2026-03-12 17:46:09,180 | INFO | Started 16 HandlerTasks
+2026-03-12 17:46:09,305 | INFO | ✅ Bot logged in as @kishoregdriveindexbot
+2026-03-12 17:46:09,540 | INFO | ✅ Group resolved: 'Jarvis'
+2026-03-12 17:46:09,540 | INFO | ✅ Bot is ready! Waiting for messages…
+2026-03-12 17:46:15,085 | ERROR | Index error: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.GetHistory")
+Traceback (most recent call last):
+  File "C:\Users\kisho\Downloads\GDRIVE\main.py", line 203, in index_command
+    async for msg in client.get_chat_history(GROUP_ID):
+    ...<9 lines>...
+                )
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\get_chat_history.py", line 101, in get_chat_history
+    messages = await get_chunk(
+               ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\messages\get_chat_history.py", line 35, in get_chunk
+    messages = await client.invoke(
+               ^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kisho\AppData\Roaming\Python\Python314\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.BotMethodInvalid: Telegram says: [400 BOT_METHOD_INVALID] - The method can't be used by bots (caused by "messages.GetHistory")
+2026-03-12 17:50:32,310 | INFO | Database ready: files.db
+2026-03-12 17:50:33,038 | INFO | Start creating a new auth key on DC2
+2026-03-12 17:50:33,039 | INFO | Connecting...
+2026-03-12 17:50:33,213 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:50:35,104 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:50:35,104 | INFO | Disconnected
+2026-03-12 17:50:35,157 | INFO | Connecting...
+2026-03-12 17:50:35,377 | INFO | Connected! Production DC2 - IPv4
+2026-03-12 17:50:35,413 | INFO | NetworkTask started
+2026-03-12 17:50:36,290 | INFO | Session initialized: Layer 158
+2026-03-12 17:50:36,290 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:50:36,290 | INFO | System: Windows 11 (en)
+2026-03-12 17:50:36,291 | INFO | Session started
+2026-03-12 17:50:36,293 | INFO | PingTask started
+2026-03-12 17:50:36,606 | INFO | PingTask stopped
+2026-03-12 17:50:36,607 | INFO | NetworkTask stopped
+2026-03-12 17:50:36,607 | INFO | Disconnected
+2026-03-12 17:50:36,607 | INFO | Session stopped
+2026-03-12 17:50:36,666 | INFO | Start creating a new auth key on DC5
+2026-03-12 17:50:36,667 | INFO | Connecting...
+2026-03-12 17:50:36,810 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:50:38,576 | INFO | Done auth key exchange: DhGenOk
+2026-03-12 17:50:38,577 | INFO | Disconnected
+2026-03-12 17:50:38,633 | INFO | Connecting...
+2026-03-12 17:50:38,697 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 17:50:38,698 | INFO | NetworkTask started
+2026-03-12 17:50:39,130 | INFO | Session initialized: Layer 158
+2026-03-12 17:50:39,131 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 17:50:39,131 | INFO | System: Windows 11 (en)
+2026-03-12 17:50:39,131 | INFO | Session started
+2026-03-12 17:50:39,132 | INFO | PingTask started
+2026-03-12 17:50:39,618 | INFO | Started 16 HandlerTasks
+2026-03-12 17:50:39,703 | INFO | ✅ Bot logged in as @kishoregdriveindexbot
+2026-03-12 17:50:39,893 | INFO | ✅ Group resolved: 'Jarvis'
+2026-03-12 17:50:39,894 | INFO | ✅ Bot is ready! Waiting for messages…
+2026-03-12 17:50:41,318 | INFO | /start from 1145764908
+2026-03-12 17:51:45,677 | INFO | Indexed: [document] tailscale-setup-1.94.2.exe (msg_id=3142)
+2026-03-12 17:52:07,315 | INFO | Search from 1145764908: 'tailscale-setup-1.94.2.exe'
+2026-03-12 18:06:15,365 | INFO | /start from 1145764908
+2026-03-12 18:06:35,808 | INFO | Indexed: [document] @PrakyTV - Made in Korea (2026) Tamil HQ HDRip - 720p - .mkv (msg_id=3143)
+2026-03-12 18:07:04,058 | INFO | Search from 1145764908: 'Made in Korea (2026) Tamil HQ HDRip - 720p - x264 - (DD+5.1 - 192Kbps & AAC 2.0) - 1.4GB - ESub.mkv'
+2026-03-12 18:15:52,194 | INFO | NetworkTask stopped
+2026-03-12 18:15:52,195 | INFO | PingTask stopped
+2026-03-12 18:15:52,196 | INFO | Disconnected
+2026-03-12 18:15:52,196 | INFO | Session stopped
+2026-03-12 18:15:52,196 | INFO | Connecting...
+2026-03-12 18:15:54,218 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 18:15:54,219 | INFO | NetworkTask started
+2026-03-12 18:15:56,222 | INFO | NetworkTask stopped
+2026-03-12 18:15:56,223 | INFO | Disconnected
+2026-03-12 18:15:56,223 | INFO | Session stopped
+2026-03-12 18:15:56,224 | INFO | Connecting...
+2026-03-12 18:15:58,028 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 18:15:58,028 | INFO | NetworkTask started
+2026-03-12 18:16:00,030 | INFO | NetworkTask stopped
+2026-03-12 18:16:00,031 | INFO | Disconnected
+2026-03-12 18:16:00,031 | INFO | Session stopped
+2026-03-12 18:16:00,031 | INFO | Connecting...
+2026-03-12 18:16:01,232 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 18:16:01,233 | INFO | NetworkTask started
+2026-03-12 18:16:03,242 | INFO | NetworkTask stopped
+2026-03-12 18:16:03,243 | INFO | Disconnected
+2026-03-12 18:16:03,243 | INFO | Session stopped
+2026-03-12 18:16:03,244 | INFO | Connecting...
+2026-03-12 18:16:04,319 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 18:16:04,319 | INFO | NetworkTask started
+2026-03-12 18:16:04,876 | INFO | Session initialized: Layer 158
+2026-03-12 18:16:04,896 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 18:16:04,896 | INFO | System: Windows 11 (en)
+2026-03-12 18:16:04,897 | INFO | Session started
+2026-03-12 18:16:04,897 | INFO | PingTask started
+2026-03-12 18:19:15,307 | INFO | NetworkTask stopped
+2026-03-12 18:19:15,308 | INFO | PingTask stopped
+2026-03-12 18:19:15,308 | INFO | Disconnected
+2026-03-12 18:19:15,309 | INFO | Session stopped
+2026-03-12 18:19:15,309 | INFO | Connecting...
+2026-03-12 18:19:25,310 | WARNING | Unable to connect due to network issues: Connection timed out
+2026-03-12 18:19:26,315 | INFO | Connecting...
+2026-03-12 18:19:30,515 | WARNING | Unable to connect due to network issues: [WinError 1236] The network connection was aborted by the local system
+2026-03-12 18:19:31,527 | INFO | Connecting...
+2026-03-12 18:19:31,528 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 18:19:32,537 | WARNING | Connection failed! Trying again...
+2026-03-12 18:19:32,537 | INFO | Disconnected
+2026-03-12 18:19:32,537 | INFO | Session stopped
+2026-03-12 18:19:32,538 | INFO | Connecting...
+2026-03-12 18:19:32,539 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 18:19:33,550 | INFO | Connecting...
+2026-03-12 18:19:33,552 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 18:19:34,563 | INFO | Connecting...
+2026-03-12 18:19:34,564 | WARNING | Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-03-12 18:19:35,616 | WARNING | Connection failed! Trying again...
+2026-03-12 18:19:35,616 | INFO | Disconnected
+2026-03-12 18:19:35,617 | INFO | Session stopped
+2026-03-12 18:19:35,618 | INFO | Connecting...
+2026-03-12 18:19:35,737 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 18:19:35,739 | INFO | NetworkTask started
+2026-03-12 18:19:36,373 | INFO | Session initialized: Layer 158
+2026-03-12 18:19:36,373 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 18:19:36,374 | INFO | System: Windows 11 (en)
+2026-03-12 18:19:36,374 | INFO | Session started
+2026-03-12 18:19:36,375 | INFO | PingTask started
+2026-03-12 18:26:12,243 | INFO | NetworkTask stopped
+2026-03-12 18:26:12,243 | INFO | PingTask stopped
+2026-03-12 18:26:12,244 | INFO | Disconnected
+2026-03-12 18:26:12,244 | INFO | Session stopped
+2026-03-12 18:26:12,245 | INFO | Connecting...
+2026-03-12 18:26:15,319 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 18:26:15,319 | INFO | NetworkTask started
+2026-03-12 18:26:16,001 | INFO | Session initialized: Layer 158
+2026-03-12 18:26:16,001 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 18:26:16,001 | INFO | System: Windows 11 (en)
+2026-03-12 18:26:16,002 | INFO | Session started
+2026-03-12 18:26:16,002 | INFO | PingTask started
+2026-03-12 18:32:46,787 | INFO | NetworkTask stopped
+2026-03-12 18:32:46,788 | INFO | PingTask stopped
+2026-03-12 18:32:46,788 | INFO | Disconnected
+2026-03-12 18:32:46,788 | INFO | Session stopped
+2026-03-12 18:32:46,789 | INFO | Connecting...
+2026-03-12 18:32:56,803 | WARNING | Unable to connect due to network issues: Connection timed out
+2026-03-12 18:32:57,811 | INFO | Connecting...
+2026-03-12 18:32:59,013 | INFO | Connected! Production DC5 - IPv4
+2026-03-12 18:32:59,013 | INFO | NetworkTask started
+2026-03-12 18:33:00,076 | INFO | Session initialized: Layer 158
+2026-03-12 18:33:00,076 | INFO | Device: CPython 3.14.3 - Pyrogram 2.0.106
+2026-03-12 18:33:00,076 | INFO | System: Windows 11 (en)
+2026-03-12 18:33:00,077 | INFO | Session started
+2026-03-12 18:33:00,077 | INFO | PingTask started
